@@ -1,0 +1,45 @@
+
+
+.home {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin: 10px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #666;
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+
+
+
+#container-do-banner {
+  width: 80%;
+  margin: auto;
+  overflow: hidden;
+  text-align: center;
+}
+
+#embrulho-do-banner {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  text-align: center;
+
+}
+
+.slide-do-banner {
+  min-width: 100%;
+  box-sizing: border-box;
+}

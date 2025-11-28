@@ -1,0 +1,42 @@
+#produtos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around; /* Adicionando espaçamento uniforme entre os itens */
+}
+
+
+.produto {
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 10px; /* Reduzindo o preenchimento */
+    width: 200px; /* Aumentando a largura */
+    margin-bottom: 20px;
+    overflow: hidden; /* Adicionando overflow hidden para lidar com conteúdo cortado */
+}
+
+.produto img {
+    width: auto; 
+  
+    height: 95px; 
+}
+
+.produto h2 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.produto p {
+    font-size: 14px;
+    color: #777;
+}
+
+.produto button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
